@@ -1,0 +1,17 @@
+*.3dmbak
+*.3dm.rhl
+*.rhl
+*.bak
+*.tmp
+*.zip
+__pycache__/
+*.py[cod]
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+local/
+.env
+.env.*
+*.pem
+*.key

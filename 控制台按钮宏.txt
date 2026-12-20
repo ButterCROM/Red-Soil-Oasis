@@ -1,0 +1,8 @@
+_-ScriptEditor _R (
+#! python 3
+import Rhino, runpy
+from pathlib import Path
+doc = Rhino.RhinoDoc.ActiveDoc
+assert doc and doc.Path and doc.Name.endswith("v261220.02.3dm"), "请先打开赤壤绿洲 v261220.02"
+runpy.run_path(str(Path(doc.Path).with_name("control_panel.py")), init_globals={"__rhino_doc__":doc})
+)

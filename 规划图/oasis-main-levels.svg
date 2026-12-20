@@ -1,0 +1,345 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="708" viewBox="0 0 1280 708">
+<title>赤壤绿洲｜主楼三层分工与通行试排</title>
+<desc>一层保留南北步道和西廊到花园的送餐路线，东侧为运动健身区。二层保留东西步道，南侧为学习创作区。三层为影音客厅，东墙屏幕及座位方向均为建议。</desc>
+<rect x="0" y="0" width="1280" height="708" rx="0" fill="#f5f3ec" stroke="none" stroke-width="0"/>
+<text x="29" y="50" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="31" font-weight="700" fill="#173b44">主楼三层布局</text>
+<text x="254" y="49" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="25" font-weight="600" fill="#41616a">/   通行与活动空间</text>
+<path d="M685 41H726" fill="none" stroke="#0e709f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<g id="direction-1" transform="translate(737 41) rotate(0)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#0e709f" stroke="#0e709f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="750" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#0e709f">主要步道</text>
+<path d="M878 41H922" fill="none" stroke="#bd5a26" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="direction-2" transform="translate(932 41) rotate(0)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#bd5a26" stroke="#bd5a26" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="945" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#9e461c">去北花园送餐</text>
+<text x="1198" y="49" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#41616a">北 ↑</text>
+<g id="option-1" transform="translate(22 80) rotate(0)">
+<rect x="0" y="0" width="404" height="546" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="44" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#173b44">一层    运动健身</text>
+<path d="M23 63H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="floorplan-0" transform="translate(202 252) rotate(0)">
+<path d="M-61.2 -147.75H61.2L147.75 -61.2V61.2L61.2 147.75H-61.2L-147.75 61.2V-61.2Z" fill="#f7f8f4" stroke="#355964" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-27.2" y="-149.9" width="54.4" height="299.8" rx="0" fill="#dbeef8" stroke="none" stroke-width="0"/>
+<rect x="-184" y="-27.2" width="184" height="54.4" rx="0" fill="#dbeef8" stroke="none" stroke-width="0"/>
+<path d="M-27.2 -148V-27H-185 M-185 27H-27.2V148M27.2 -148V148" fill="none" stroke="#9fc7db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="-162" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#215f51">北花园</text>
+<text x="0" y="174" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#3b636f">南气闸</text>
+<path d="M9 136V-127" fill="none" stroke="#0e709f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<g id="direction-3" transform="translate(9 -138) rotate(-90)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#0e709f" stroke="#0e709f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M-174 4H-27Q-10 4 -10 -13V-94" fill="none" stroke="#bd5a26" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="direction-4" transform="translate(-10 -105) rotate(-90)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#bd5a26" stroke="#bd5a26" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="-124" y="-5" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#87401d">西翼餐厨</text>
+<path d="M40 -109H76L130 -55V55L76 109H40Z" fill="#f4eada" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="75" y="-71" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#924422">健身区</text>
+<rect x="49" y="-49" width="26" height="75" rx="6" fill="#c8e0d8" stroke="#4e8875" stroke-width="1.5"/>
+<path d="M52 -39H72M52 16H72" fill="none" stroke="#4e8875" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<g id="cycle-5" transform="translate(105 -7) rotate(0)">
+<rect x="-3" y="-27" width="6" height="53" rx="1" fill="#cbd8df" stroke="#41616a" stroke-width="1.1"/>
+<rect x="-11" y="-25" width="22" height="4" rx="1" fill="#355964" stroke="#355964" stroke-width="0.5"/>
+<rect x="-11" y="22" width="22" height="4" rx="1" fill="#355964" stroke="#355964" stroke-width="0.5"/>
+<path d="M-13 -22V-13H13V-22" fill="none" stroke="#588299" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-9" y="9" width="18" height="10" rx="5" fill="#355964" stroke="#41616a" stroke-width="1"/>
+<rect x="-6" y="-25" width="12" height="7" rx="1" fill="#dceaf2" stroke="#41616a" stroke-width="1.4"/>
+<path d="M-12 -1H12M-12 -6V4M12 -6V4" fill="none" stroke="#355964" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="weights-6" transform="translate(80 62) rotate(0)">
+<rect x="-31" y="-12" width="62" height="24" rx="3" fill="#f9f9f6" stroke="#aa7c48" stroke-width="1.3"/>
+<path d="M-20 -7v14 M-23 -5h6 M-23 5h6" fill="none" stroke="#41616a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-7 -7v14 M-10 -5h6 M-10 5h6" fill="none" stroke="#41616a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M7 -7v14 M4 -5h6 M4 5h6" fill="none" stroke="#41616a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M20 -7v14 M17 -5h6 M17 5h6" fill="none" stroke="#41616a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="wardrobe-7" transform="translate(-91 91) rotate(45)">
+<rect x="-40" y="-10" width="80" height="20" rx="2" fill="#f8e5c8" stroke="#aa7c48" stroke-width="1.5"/>
+<path d="M-20 -10V10M0 -10V10M20 -10V10" fill="none" stroke="#aa7c48" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="-72" y="57" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#41616a">收纳柜</text>
+<g id="spiral-8" transform="translate(-66.3 -66.3) rotate(0)">
+<g transform="scale(0.68)">
+<circle cx="0" cy="0" r="52.5" fill="#fefdfa" stroke="#355964" stroke-width="2.7"/>
+<path d="M5.00 0.00L51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 1.91L47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 3.54L36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 4.62L19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0.00 5.00L0.00 51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 4.62L-19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 3.54L-36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 1.91L-47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5.00 0.00L-51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 -1.91L-47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 -3.54L-36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 -4.62L-19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-0.00 -5.00L-0.00 -51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 -4.62L19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 -3.54L36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 -1.91L47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="6" fill="#355964" stroke="none" stroke-width="1"/>
+<path d="M25 24 A35 35 0 1 1 32 -14" fill="none" stroke="#0e709f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 -14L35 -6L36 -19Z" fill="#0e709f" stroke="#0e709f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<path d="M23 443H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="482" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">单车和拉伸垫放在东侧。</text>
+<text x="22" y="518" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">西廊出来向北转，不穿过活动区。</text>
+</g>
+<g id="option-2" transform="translate(438 80) rotate(0)">
+<rect x="0" y="0" width="404" height="546" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="44" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#173b44">二层    学习创作</text>
+<path d="M23 63H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="floorplan-1" transform="translate(202 252) rotate(0)">
+<path d="M-61.2 -147.75H61.2L147.75 -61.2V61.2L61.2 147.75H-61.2L-147.75 61.2V-61.2Z" fill="#f7f8f4" stroke="#355964" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-183" y="-27.2" width="366" height="54.4" rx="0" fill="#dbeef8" stroke="none" stroke-width="0"/>
+<path d="M-183 -27.2H183 M-183 27.2H183" fill="none" stroke="#9fc7db" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-173 9H164" fill="none" stroke="#0e709f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<g id="direction-9" transform="translate(177 9) rotate(0)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#0e709f" stroke="#0e709f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="-115" y="-3" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#0e709f">西翼卧室</text>
+<text x="116" y="-3" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#0e709f">东侧农场</text>
+<path d="M-116 42H116V70L53 133H-53L-116 70Z" fill="#e7f2ec" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" />
+<text x="-2" y="95" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#215f51">学习创作区</text>
+<g id="workbench-10" transform="translate(-81 89) rotate(-135)">
+<rect x="-38" y="-13" width="76" height="26" rx="3" fill="#f8e5c8" stroke="#aa7c48" stroke-width="1.6"/>
+<rect x="-17" y="-10" width="34" height="4" rx="1" fill="#355964" stroke="#41616a" stroke-width="1.1"/>
+<rect x="-12" y="-1" width="24" height="10" rx="1" fill="#fffef8" stroke="#41616a" stroke-width="1.15"/>
+<rect x="18" y="1" width="5" height="8" rx="3" fill="#fffef8" stroke="#41616a" stroke-width="1"/>
+<g id="plant-11" transform="translate(-28 0) rotate(0)">
+<circle cx="0" cy="0" r="5.22" fill="#f7dec4" stroke="#c28c63" stroke-width="1.3"/>
+<g id="leaf-12" transform="translate(0 0) rotate(0)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="4.06" fill="#83ad7f"/>
+</g>
+<g id="leaf-13" transform="translate(0 0) rotate(51)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="4.93" fill="#4b8e75"/>
+</g>
+<g id="leaf-14" transform="translate(0 0) rotate(102)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="5.8" fill="#a0c291"/>
+</g>
+<g id="leaf-15" transform="translate(0 0) rotate(153)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="4.06" fill="#83ad7f"/>
+</g>
+<g id="leaf-16" transform="translate(0 0) rotate(204)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="4.93" fill="#4b8e75"/>
+</g>
+<g id="leaf-17" transform="translate(0 0) rotate(255)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="5.8" fill="#a0c291"/>
+</g>
+<g id="leaf-18" transform="translate(0 0) rotate(306)">
+<ellipse cx="0" cy="-4.06" rx="2.32" ry="4.06" fill="#83ad7f"/>
+</g>
+</g>
+<g id="seat-19" transform="translate(0 28) rotate(180)">
+<rect x="-11" y="-10" width="22" height="20" rx="5" fill="#dceaf2" stroke="#588299" stroke-width="1.6"/>
+<rect x="-11" y="-10" width="22" height="5" rx="2" fill="#fffef8" stroke="#588299" stroke-width="1.4"/>
+</g>
+</g>
+<g id="craft-20" transform="translate(78 82) rotate(135)">
+<rect x="-40" y="-16" width="80" height="32" rx="3" fill="#f8e5c8" stroke="#aa7c48" stroke-width="1.6"/>
+<g id="book-21" transform="translate(23 3) rotate(4)">
+<rect x="-10" y="-7" width="20" height="14" rx="1.6" fill="#fffefb" stroke="#41616a" stroke-width="1.1"/>
+<path d="M0 -7V7M-7 -3H-3M-7 0H-3M3 -3H7M3 0H7" fill="none" stroke="#41616a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M5 -7V10" fill="none" stroke="#924422" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-34" y="-11" width="29" height="22" rx="2" fill="#fffef8" stroke="#4e8875" stroke-width="1.3"/>
+<path d="M-31 7L-23 -5L-16 7ZM-14 -6V6" fill="none" stroke="#4e8875" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+<g id="seat-22" transform="translate(0 31) rotate(180)">
+<rect x="-11" y="-10" width="22" height="20" rx="5" fill="#dceaf2" stroke="#588299" stroke-width="1.6"/>
+<rect x="-11" y="-10" width="22" height="5" rx="2" fill="#fffef8" stroke="#588299" stroke-width="1.4"/>
+</g>
+</g>
+<g id="shelf-23" transform="translate(0 131) rotate(0)">
+<rect x="-43" y="-10" width="86" height="20" rx="2" fill="#f8e5c8" stroke="#aa7c48" stroke-width="1.6"/>
+<rect x="-38" y="-7" width="5" height="10" rx="1" fill="#fffef8" stroke="#4e8875" stroke-width="1"/>
+<rect x="-32" y="-7" width="5" height="11" rx="1" fill="#fffef8" stroke="#aa7c48" stroke-width="1"/>
+<rect x="-26" y="-7" width="5" height="12" rx="1" fill="#fffef8" stroke="#588299" stroke-width="1"/>
+<rect x="-20" y="-7" width="5" height="13" rx="1" fill="#fffef8" stroke="#4e8875" stroke-width="1"/>
+<rect x="-14" y="-7" width="5" height="10" rx="1" fill="#fffef8" stroke="#aa7c48" stroke-width="1"/>
+<rect x="-8" y="-7" width="5" height="11" rx="1" fill="#fffef8" stroke="#588299" stroke-width="1"/>
+<rect x="4" y="-7" width="5" height="10" rx="1" fill="#fffef8" stroke="#aa7c48" stroke-width="1"/>
+<rect x="10" y="-7" width="5" height="11" rx="1" fill="#fffef8" stroke="#588299" stroke-width="1"/>
+<rect x="16" y="-7" width="5" height="12" rx="1" fill="#fffef8" stroke="#4e8875" stroke-width="1"/>
+<rect x="22" y="-7" width="5" height="13" rx="1" fill="#fffef8" stroke="#aa7c48" stroke-width="1"/>
+<rect x="28" y="-7" width="5" height="10" rx="1" fill="#fffef8" stroke="#588299" stroke-width="1"/>
+<rect x="34" y="-7" width="5" height="11" rx="1" fill="#fffef8" stroke="#4e8875" stroke-width="1"/>
+<path d="M0 -9V9" fill="none" stroke="#aa7c48" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<g id="spiral-24" transform="translate(-66.3 -66.3) rotate(0)">
+<g transform="scale(0.68)">
+<circle cx="0" cy="0" r="52.5" fill="#fefdfa" stroke="#355964" stroke-width="2.7"/>
+<path d="M5.00 0.00L51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 1.91L47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 3.54L36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 4.62L19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0.00 5.00L0.00 51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 4.62L-19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 3.54L-36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 1.91L-47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5.00 0.00L-51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 -1.91L-47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 -3.54L-36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 -4.62L-19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-0.00 -5.00L-0.00 -51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 -4.62L19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 -3.54L36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 -1.91L47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="6" fill="#355964" stroke="none" stroke-width="1"/>
+<path d="M25 24 A35 35 0 1 1 32 -14" fill="none" stroke="#0e709f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 -14L35 -6L36 -19Z" fill="#0e709f" stroke="#0e709f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<path d="M23 443H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="482" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">书桌与手工台放在南侧。</text>
+<text x="22" y="518" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">卧室和农场之间保留直通的路线。</text>
+</g>
+<g id="option-3" transform="translate(854 80) rotate(0)">
+<rect x="0" y="0" width="404" height="546" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="44" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="25" font-weight="700" fill="#173b44">三层    独立影音客厅</text>
+<path d="M23 63H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<g id="floorplan-2" transform="translate(202 252) rotate(0)">
+<path d="M-61.2 -147.75H61.2L147.75 -61.2V61.2L61.2 147.75H-61.2L-147.75 61.2V-61.2Z" fill="#f7f8f4" stroke="#355964" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" />
+<text x="0" y="-161" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#3b636f">旋梯继续通往屋顶</text>
+<rect x="-26" y="-58" width="124" height="141" rx="13" fill="#e2f0e6" stroke="#c3ddcc" stroke-width="1.3"/>
+<path d="M-119 -46V-20H-98 M-49 -20H-21V-94" fill="none" stroke="#355964" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g id="seats-25" transform="translate(5 12) rotate(-90)">
+<g transform="scale(0.75)">
+<g id="armchair-26" transform="translate(0 0) rotate(0)">
+<rect x="-75" y="-21" width="150" height="42" rx="6" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.8"/>
+<rect x="-68" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="-34" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="0" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="34" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="-73" y="-20" width="146" height="8" rx="3" fill="#c6e3d0" stroke="#4e8875" stroke-width="1.25"/>
+<rect x="-75" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+<rect x="68" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+</g>
+</g>
+</g>
+<g id="seats-27" transform="translate(41 -65) rotate(-37)">
+<g transform="scale(0.75)">
+<g id="armchair-28" transform="translate(0 0) rotate(0)">
+<rect x="-24" y="-21" width="48" height="42" rx="6" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.8"/>
+<rect x="-17" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="-22" y="-20" width="44" height="8" rx="3" fill="#c6e3d0" stroke="#4e8875" stroke-width="1.25"/>
+<rect x="-24" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+<rect x="17" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+</g>
+</g>
+</g>
+<g id="seats-29" transform="translate(41 90) rotate(-143)">
+<g transform="scale(0.75)">
+<g id="armchair-30" transform="translate(0 0) rotate(0)">
+<rect x="-24" y="-21" width="48" height="42" rx="6" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.8"/>
+<rect x="-17" y="-12" width="34" height="32" rx="4" fill="#dbefe1" stroke="#4e8875" stroke-width="1.4"/>
+<rect x="-22" y="-20" width="44" height="8" rx="3" fill="#c6e3d0" stroke="#4e8875" stroke-width="1.25"/>
+<rect x="-24" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+<rect x="17" y="-11" width="7" height="29" rx="3" fill="#b4d7c7" stroke="#4e8875" stroke-width="1.2"/>
+</g>
+</g>
+</g>
+<g id="tea-31" transform="translate(51 12) rotate(0)">
+<rect x="-17" y="-30" width="34" height="60" rx="12" fill="#f8e5c8" stroke="#aa7c48" stroke-width="1.6"/>
+<g id="book-32" transform="translate(0 -11) rotate(10)">
+<rect x="-10" y="-7" width="20" height="14" rx="1.6" fill="#fffefb" stroke="#41616a" stroke-width="1.1"/>
+<path d="M0 -7V7M-7 -3H-3M-7 0H-3M3 -3H7M3 0H7" fill="none" stroke="#41616a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<circle cx="2" cy="14" r="5" fill="#fff" stroke="#aa7c48" stroke-width="1.3"/>
+</g>
+<rect x="132" y="-56" width="7" height="112" rx="1" fill="#1b444c" stroke="#163e45" stroke-width="1"/>
+<rect x="125" y="-49" width="6" height="98" rx="1" fill="#83c3db" stroke="#43849c" stroke-width="1"/>
+<text x="99" y="19" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#41616a">屏幕</text>
+<rect x="121" y="56" width="12" height="14" rx="2" fill="#5b787e" stroke="#355964" stroke-width="1.4"/>
+<rect x="121" y="-70" width="12" height="14" rx="2" fill="#5b787e" stroke="#355964" stroke-width="1.4"/>
+<path d="M-72 -31V70" fill="none" stroke="#0e709f" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<g id="direction-33" transform="translate(-72 79) rotate(90)">
+<path d="M0 0L-12 -6L-12 6Z" fill="#0e709f" stroke="#0e709f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<text x="-109" y="17" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="500" fill="#41616a">过道</text>
+<g id="plant-34" transform="translate(91 -87) rotate(0)">
+<circle cx="0" cy="0" r="7.2" fill="#f7dec4" stroke="#c28c63" stroke-width="1.3"/>
+<g id="leaf-35" transform="translate(0 0) rotate(0)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+<g id="leaf-36" transform="translate(0 0) rotate(51)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="6.800000000000001" fill="#4b8e75"/>
+</g>
+<g id="leaf-37" transform="translate(0 0) rotate(102)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="8" fill="#a0c291"/>
+</g>
+<g id="leaf-38" transform="translate(0 0) rotate(153)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+<g id="leaf-39" transform="translate(0 0) rotate(204)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="6.800000000000001" fill="#4b8e75"/>
+</g>
+<g id="leaf-40" transform="translate(0 0) rotate(255)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="8" fill="#a0c291"/>
+</g>
+<g id="leaf-41" transform="translate(0 0) rotate(306)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+</g>
+<g id="plant-42" transform="translate(91 88) rotate(0)">
+<circle cx="0" cy="0" r="7.2" fill="#f7dec4" stroke="#c28c63" stroke-width="1.3"/>
+<g id="leaf-43" transform="translate(0 0) rotate(0)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+<g id="leaf-44" transform="translate(0 0) rotate(51)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="6.800000000000001" fill="#4b8e75"/>
+</g>
+<g id="leaf-45" transform="translate(0 0) rotate(102)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="8" fill="#a0c291"/>
+</g>
+<g id="leaf-46" transform="translate(0 0) rotate(153)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+<g id="leaf-47" transform="translate(0 0) rotate(204)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="6.800000000000001" fill="#4b8e75"/>
+</g>
+<g id="leaf-48" transform="translate(0 0) rotate(255)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="8" fill="#a0c291"/>
+</g>
+<g id="leaf-49" transform="translate(0 0) rotate(306)">
+<ellipse cx="0" cy="-5.6000000000000005" rx="3.2" ry="5.6000000000000005" fill="#83ad7f"/>
+</g>
+</g>
+<text x="0" y="130" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="600" fill="#215f51">影音客厅</text>
+<g id="spiral-50" transform="translate(-66.3 -66.3) rotate(0)">
+<g transform="scale(0.68)">
+<circle cx="0" cy="0" r="52.5" fill="#fefdfa" stroke="#355964" stroke-width="2.7"/>
+<path d="M5.00 0.00L51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 1.91L47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 3.54L36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 4.62L19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0.00 5.00L0.00 51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 4.62L-19.52 47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 3.54L-36.06 36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 1.91L-47.12 19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-5.00 0.00L-51.00 0.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-4.62 -1.91L-47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-3.54 -3.54L-36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.91 -4.62L-19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-0.00 -5.00L-0.00 -51.00" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1.91 -4.62L19.52 -47.12" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M3.54 -3.54L36.06 -36.06" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M4.62 -1.91L47.12 -19.52" fill="none" stroke="#8da4aa" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="6" fill="#355964" stroke="none" stroke-width="1"/>
+<path d="M25 24 A35 35 0 1 1 32 -14" fill="none" stroke="#0e709f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M26 -14L35 -6L36 -19Z" fill="#0e709f" stroke="#0e709f" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</g>
+</g>
+<path d="M23 443H381" fill="none" stroke="#dbe6e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="482" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">上屋顶无需经过屏幕前方。</text>
+<text x="22" y="518" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">建议屏幕靠东，观众从沙发后进出。</text>
+</g>
+<text x="28" y="663" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">三层用途均已确定。健身器材、家具、屏幕和梯口的布置为试排，二层步道宽度待复核。</text>
+<path d="M1128 657H1196M1128 652V662M1162 652V662M1196 652V662" fill="none" stroke="#355964" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1210" y="663" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#41616a">2 m</text>
+</svg>

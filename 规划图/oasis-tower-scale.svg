@@ -1,0 +1,739 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850">
+<title>赤壤绿洲｜双翼光伏塔尺度比较</title>
+<desc>上排从南面看单塔立面，下排俯视两塔四盘。各图按同一行的比例绘制。三案盘径4.8、6和8米，盘心从各自塔基起高6、8和10米。</desc>
+<defs><linearGradient id="sun" x1="0" y1="0" x2="0.75" y2="1"><stop stop-color="#365e88" offset="0"/><stop stop-color="#132b50" offset="1"/></linearGradient></defs>
+<rect x="0" y="0" width="1280" height="850" rx="0" fill="#f4f2ec" stroke="none" stroke-width="0"/>
+<text x="27" y="50" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="32" font-weight="700" fill="#173b44">双翼光伏塔</text>
+<text x="223" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="24" font-weight="600" fill="#41616a">/   三种尺度试排</text>
+<circle cx="711" cy="41" r="7" fill="#e27936" stroke="#173b44" stroke-width="1.7"/>
+<text x="727" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#173b44">塔心</text>
+<rect x="819" y="34" width="33" height="13" rx="0" fill="#bba995" stroke="none" stroke-width="0"/>
+<text x="865" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#173b44">巡检路</text>
+<rect x="981" y="34" width="35" height="13" rx="0" fill="#cbe6e1" stroke="none" stroke-width="0"/>
+<path d="M982 41H1014" fill="none" stroke="#348876" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<text x="1028" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="600" fill="#173b44">拟延伸的检修支路</text>
+<g id="choice-0" transform="translate(22 80) rotate(0)">
+<rect x="0" y="0" width="404" height="717" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="21" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#173b44">A   沿用初版盘径</text>
+<text x="381" y="42" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#0e709f">直径 4.8 m</text>
+<path d="M21 61H383" fill="none" stroke="#dbe6e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M21 304H384" fill="none" stroke="#ad9d88" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="305" width="363" height="5" rx="0" fill="#f5ece1" stroke="none" stroke-width="0"/>
+<g id="structure-1" transform="translate(219 199.60000000000002) rotate(0)">
+<path d="M-7 99.39999999999998L-4 0H4L7 99.39999999999998Z" fill="#9aadb0" stroke="#29485c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-43.43 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-43.43 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L43.43 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L43.43 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-55.68 0H55.68" fill="none" stroke="#29485c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-55.68 0H55.68" fill="none" stroke="#aec2cd" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-9" y="38" width="18" height="7" rx="1" fill="#e28748" stroke="#355964" stroke-width="1.6"/>
+<rect x="-18" y="96.39999999999998" width="36" height="8" rx="2" fill="#acbdba" stroke="#29485c" stroke-width="1.5"/>
+<rect x="-10" y="88.39999999999998" width="20" height="9" rx="1" fill="#29485c" stroke="#29485c" stroke-width="1"/>
+<g id="solar-2" transform="translate(-55.68 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="41.76" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="15.8688" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="28.3968" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="38.4192" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L41.76 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L38.58 15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L29.53 29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L15.98 38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 41.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-15.98 38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-29.53 29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-38.58 15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.76 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-38.58 -15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-29.53 -29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-15.98 -38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -41.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L15.98 -38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L29.53 -29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L38.58 -15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="4.84416" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.63088" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="-55.68" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<g id="solar-3" transform="translate(55.68 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="41.76" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="15.8688" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="28.3968" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="38.4192" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L41.76 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L38.58 15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L29.53 29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L15.98 38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 41.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-15.98 38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-29.53 29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-38.58 15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.76 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-38.58 -15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-29.53 -29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-15.98 -38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -41.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L15.98 -38.58" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L29.53 -29.53" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L38.58 -15.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="4.84416" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.63088" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="55.68" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<circle cx="0" cy="0" r="9" fill="#e37537" stroke="#29485c" stroke-width="2.2"/>
+<circle cx="0" cy="0" r="3.5" fill="#fff1d5" stroke="none" stroke-width="1"/>
+</g>
+<g id="person-4" transform="translate(134 303) rotate(0)">
+<circle cx="0" cy="-27" r="3.3" fill="#41616a" stroke="none" stroke-width="1"/>
+<path d="M0 -21V-12" fill="none" stroke="#41616a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-2 -21L-5 -18L-6 -11M2 -21L5 -18L6 -11" fill="none" stroke="#41616a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.7 -12L-3 -1M1.7 -12L3 -1" fill="none" stroke="#41616a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M24 199.60000000000002H117.56" fill="none" stroke="#738993" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M27 199.60000000000002L27 304" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 199.60000000000002h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 304h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="257.8" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="600" fill="#173b44">6 m</text>
+<path d="M121.56 330L316.44 330" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M121.56 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M316.44 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="151" y="315" width="136" height="28" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<text x="219" y="336" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#173b44">翼展 11.2 m</text>
+<rect x="18" y="363" width="368" height="250" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0"/>
+<path d="M47.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69.8 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.19999999999999 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M137 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159.39999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M181.79999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M204.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M226.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M271.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293.79999999999995 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M316.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M338.59999999999997 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M361 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 601H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 578.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 556.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 533.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 511.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 489H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 466.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 444.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 421.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 399.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 377H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" stroke="#bba995" stroke-width="17.919999999999998" fill="none" stroke-linejoin="round"/>
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" fill="none" stroke="#fff9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="81" y="480.03999999999996" width="23.52" height="17.919999999999998" rx="0" fill="#bba995" stroke="none" stroke-width="0"/>
+<rect x="104.52" y="480.03999999999996" width="128.8" height="17.919999999999998" rx="0" fill="#cbe6e1" stroke="none" stroke-width="0"/>
+<path d="M104.52 489H233.32" fill="none" stroke="#348876" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="29.480000000000004" y="449.8" width="35.839999999999996" height="26.88" rx="1" fill="#728990" stroke="#41616a" stroke-width="1.3"/>
+<text x="47.4" y="468.24" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="13" font-weight="500" fill="white">储能</text>
+<path d="M134.76 529.32H206.44" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-5" transform="translate(134.76 529.32) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="26.88" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="10.2144" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="18.2784" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="24.7296" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.11808" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="1.69344" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-6" transform="translate(206.44 529.32) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="26.88" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="10.2144" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="18.2784" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="24.7296" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.11808" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="1.69344" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="170.6" cy="529.32" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="170.6" cy="529.32" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<path d="M134.76 448.68H206.44" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-7" transform="translate(134.76 448.68) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="26.88" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="10.2144" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="18.2784" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="24.7296" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.11808" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="1.69344" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-8" transform="translate(206.44 448.68) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="26.88" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="10.2144" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="18.2784" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="24.7296" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.88 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -26.88" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L10.29 -24.83" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.01 -19.01" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L24.83 -10.29" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.11808" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="1.69344" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="170.6" cy="448.68" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="170.6" cy="448.68" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<text x="32" y="390" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#41616a">北 ↑</text>
+<text x="100" y="592" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16.5" font-weight="600" fill="#173b44">原中心</text>
+<text x="23" y="648" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="600" fill="#173b44">塔心距 7.2 m</text>
+<text x="382" y="648" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="500" fill="#41616a">四盘外框 11.2 × 12.0 m</text>
+<text x="23" y="690" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="500" fill="#41616a">沿用原阵列中心，调整南北间距。</text>
+</g>
+<g id="choice-1" transform="translate(438 80) rotate(0)">
+<rect x="0" y="0" width="404" height="717" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="21" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#173b44">B   加大圆盘</text>
+<text x="381" y="42" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#0e709f">直径 6.0 m</text>
+<path d="M21 61H383" fill="none" stroke="#dbe6e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M21 304H384" fill="none" stroke="#ad9d88" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="305" width="363" height="5" rx="0" fill="#f5ece1" stroke="none" stroke-width="0"/>
+<g id="structure-9" transform="translate(219 164.8) rotate(0)">
+<path d="M-7 134.2L-4 0H4L7 134.2Z" fill="#9aadb0" stroke="#29485c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-51.57 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-51.57 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L51.57 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L51.57 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-66.11999999999999 0H66.11999999999999" fill="none" stroke="#29485c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-66.11999999999999 0H66.11999999999999" fill="none" stroke="#aec2cd" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-9" y="38" width="18" height="7" rx="1" fill="#e28748" stroke="#355964" stroke-width="1.6"/>
+<rect x="-18" y="131.2" width="36" height="8" rx="2" fill="#acbdba" stroke="#29485c" stroke-width="1.5"/>
+<rect x="-10" y="123.19999999999999" width="20" height="9" rx="1" fill="#29485c" stroke="#29485c" stroke-width="1"/>
+<g id="solar-10" transform="translate(-66.11999999999999 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="52.199999999999996" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="19.836" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="35.496" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="48.024" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L52.20 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L48.23 19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L36.91 36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.98 48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 52.20" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.98 48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-36.91 36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-48.23 19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-52.20 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-48.23 -19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-36.91 -36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.98 -48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -52.20" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.98 -48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L36.91 -36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L48.23 -19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="6.0552" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="3.2885999999999997" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="-66.11999999999999" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<g id="solar-11" transform="translate(66.11999999999999 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="52.199999999999996" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="19.836" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="35.496" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="48.024" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L52.20 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L48.23 19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L36.91 36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.98 48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 52.20" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.98 48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-36.91 36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-48.23 19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-52.20 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-48.23 -19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-36.91 -36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-19.98 -48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -52.20" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L19.98 -48.23" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L36.91 -36.91" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L48.23 -19.98" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="6.0552" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="3.2885999999999997" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="66.11999999999999" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<circle cx="0" cy="0" r="9" fill="#e37537" stroke="#29485c" stroke-width="2.2"/>
+<circle cx="0" cy="0" r="3.5" fill="#fff1d5" stroke="none" stroke-width="1"/>
+</g>
+<g id="person-12" transform="translate(134 303) rotate(0)">
+<circle cx="0" cy="-27" r="3.3" fill="#41616a" stroke="none" stroke-width="1"/>
+<path d="M0 -21V-12" fill="none" stroke="#41616a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-2 -21L-5 -18L-6 -11M2 -21L5 -18L6 -11" fill="none" stroke="#41616a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.7 -12L-3 -1M1.7 -12L3 -1" fill="none" stroke="#41616a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M24 164.8H96.68" fill="none" stroke="#738993" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M27 164.8L27 304" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 164.8h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 304h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="240.4" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="600" fill="#173b44">8 m</text>
+<path d="M100.68 330L337.32 330" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M100.68 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M337.32 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="151" y="315" width="136" height="28" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<text x="219" y="336" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#173b44">翼展 13.6 m</text>
+<rect x="18" y="363" width="368" height="250" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0"/>
+<path d="M47.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69.8 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.19999999999999 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M137 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159.39999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M181.79999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M204.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M226.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M271.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293.79999999999995 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M316.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M338.59999999999997 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M361 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 601H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 578.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 556.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 533.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 511.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 489H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 466.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 444.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 421.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 399.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 377H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" stroke="#bba995" stroke-width="17.919999999999998" fill="none" stroke-linejoin="round"/>
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" fill="none" stroke="#fff9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="81" y="480.03999999999996" width="23.52" height="17.919999999999998" rx="0" fill="#bba995" stroke="none" stroke-width="0"/>
+<rect x="104.52" y="480.03999999999996" width="175.84000000000003" height="17.919999999999998" rx="0" fill="#cbe6e1" stroke="none" stroke-width="0"/>
+<path d="M104.52 489H280.36" fill="none" stroke="#348876" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="29.480000000000004" y="449.8" width="35.839999999999996" height="26.88" rx="1" fill="#728990" stroke="#41616a" stroke-width="1.3"/>
+<text x="47.4" y="468.24" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="13" font-weight="500" fill="white">储能</text>
+<path d="M161.64 536.04H246.76" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-13" transform="translate(161.64 536.04) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="33.599999999999994" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="12.767999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="22.848" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.911999999999995" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.8975999999999997" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.1167999999999996" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-14" transform="translate(246.76 536.04) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="33.599999999999994" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="12.767999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="22.848" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.911999999999995" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.8975999999999997" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.1167999999999996" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="204.2" cy="536.04" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="204.2" cy="536.04" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<path d="M161.64 441.96000000000004H246.76" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-15" transform="translate(161.64 441.96000000000004) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="33.599999999999994" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="12.767999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="22.848" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.911999999999995" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.8975999999999997" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.1167999999999996" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-16" transform="translate(246.76 441.96000000000004) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="33.599999999999994" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="12.767999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="22.848" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.911999999999995" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-33.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -33.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L12.86 -31.04" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L23.76 -23.76" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.04 -12.86" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="3.8975999999999997" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.1167999999999996" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="204.2" cy="441.96000000000004" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="204.2" cy="441.96000000000004" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<text x="32" y="390" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#41616a">北 ↑</text>
+<text x="100" y="592" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16.5" font-weight="600" fill="#173b44">向东移 3 m</text>
+<text x="23" y="648" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="600" fill="#173b44">塔心距 8.4 m</text>
+<text x="382" y="648" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="500" fill="#41616a">四盘外框 13.6 × 14.4 m</text>
+<text x="23" y="690" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="500" fill="#41616a">盘径比 A 大 25%，翼展增加 2.4 m。</text>
+</g>
+<g id="choice-2" transform="translate(854 80) rotate(0)">
+<rect x="0" y="0" width="404" height="717" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="21" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#173b44">C   与穹顶等径</text>
+<text x="381" y="42" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="21" font-weight="700" fill="#0e709f">直径 8.0 m</text>
+<path d="M21 61H383" fill="none" stroke="#dbe6e6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M21 304H384" fill="none" stroke="#ad9d88" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="305" width="363" height="5" rx="0" fill="#f5ece1" stroke="none" stroke-width="0"/>
+<g id="structure-17" transform="translate(219 130) rotate(0)">
+<path d="M-7 169L-4 0H4L7 169Z" fill="#9aadb0" stroke="#29485c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-65.15 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L-65.15 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L65.15 1" fill="none" stroke="#29485c" stroke-width="3.9" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 42L65.15 1" fill="none" stroke="#abc0c3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83.52 0H83.52" fill="none" stroke="#29485c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-83.52 0H83.52" fill="none" stroke="#aec2cd" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="-9" y="38" width="18" height="7" rx="1" fill="#e28748" stroke="#355964" stroke-width="1.6"/>
+<rect x="-18" y="166" width="36" height="8" rx="2" fill="#acbdba" stroke="#29485c" stroke-width="1.5"/>
+<rect x="-10" y="158" width="20" height="9" rx="1" fill="#29485c" stroke="#29485c" stroke-width="1"/>
+<g id="solar-18" transform="translate(-83.52 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="69.6" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="26.447999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="47.328" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="64.032" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L69.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L64.30 26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L49.21 49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L26.63 64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 69.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.63 64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-49.21 49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-64.30 26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-69.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-64.30 -26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-49.21 -49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.63 -64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -69.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L26.63 -64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L49.21 -49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L64.30 -26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="8.073599999999999" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="4.384799999999999" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="-83.52" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<g id="solar-19" transform="translate(83.52 0) rotate(0)">
+<g transform="scale(1 0.5)">
+<circle cx="0" cy="0" r="69.6" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="26.447999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="47.328" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="64.032" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L69.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L64.30 26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L49.21 49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L26.63 64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 69.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.63 64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-49.21 49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-64.30 26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-69.60 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-64.30 -26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-49.21 -49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-26.63 -64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -69.60" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L26.63 -64.30" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L49.21 -49.21" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L64.30 -26.63" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="8.073599999999999" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="4.384799999999999" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="83.52" cy="0" r="3.3" fill="#dce9ec" stroke="#29485c" stroke-width="1.1"/>
+<circle cx="0" cy="0" r="9" fill="#e37537" stroke="#29485c" stroke-width="2.2"/>
+<circle cx="0" cy="0" r="3.5" fill="#fff1d5" stroke="none" stroke-width="1"/>
+</g>
+<g id="person-20" transform="translate(134 303) rotate(0)">
+<circle cx="0" cy="-27" r="3.3" fill="#41616a" stroke="none" stroke-width="1"/>
+<path d="M0 -21V-12" fill="none" stroke="#41616a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-2 -21L-5 -18L-6 -11M2 -21L5 -18L6 -11" fill="none" stroke="#41616a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M-1.7 -12L-3 -1M1.7 -12L3 -1" fill="none" stroke="#41616a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+<path d="M24 130H61.880000000000024" fill="none" stroke="#738993" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M27 130L27 304" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 130h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M22 304h10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="36" y="223" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="600" fill="#173b44">10 m</text>
+<path d="M65.88000000000002 330L372.12 330" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M65.88000000000002 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M372.12 325v10" fill="none" stroke="#738993" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="151" y="315" width="136" height="28" rx="0" fill="white" stroke="none" stroke-width="0"/>
+<text x="219" y="336" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#173b44">翼展 17.6 m</text>
+<rect x="18" y="363" width="368" height="250" rx="0" fill="#fbf8f3" stroke="none" stroke-width="0"/>
+<path d="M47.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M69.8 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M92.19999999999999 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M114.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M137 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M159.39999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M181.79999999999998 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M204.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M226.6 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M249 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M271.4 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M293.79999999999995 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M316.2 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M338.59999999999997 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M361 366V610" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 601H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 578.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 556.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 533.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 511.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 489H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 466.6H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 444.2H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 421.8H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 399.4H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M19 377H385" fill="none" stroke="#efe8df" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" stroke="#bba995" stroke-width="17.919999999999998" fill="none" stroke-linejoin="round"/>
+<path d="M170.6,363L170.6,377L81,421.8L81,533.8L21.64,545.112" fill="none" stroke="#fff9e6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<rect x="81" y="480.03999999999996" width="23.52" height="17.919999999999998" rx="0" fill="#bba995" stroke="none" stroke-width="0"/>
+<rect x="104.52" y="480.03999999999996" width="254.23999999999995" height="17.919999999999998" rx="0" fill="#cbe6e1" stroke="none" stroke-width="0"/>
+<path d="M104.52 489H358.75999999999993" fill="none" stroke="#348876" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<rect x="29.480000000000004" y="449.8" width="35.839999999999996" height="26.88" rx="1" fill="#728990" stroke="#41616a" stroke-width="1.3"/>
+<text x="47.4" y="468.24" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="13" font-weight="500" fill="white">储能</text>
+<path d="M206.44 547.24H313.96" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-21" transform="translate(206.44 547.24) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="44.8" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="17.023999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.464" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="41.216" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="5.1968" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.8224" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-22" transform="translate(313.96 547.24) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="44.8" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="17.023999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.464" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="41.216" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="5.1968" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.8224" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="260.2" cy="547.24" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="260.2" cy="547.24" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<path d="M206.44 430.76H313.96" fill="none" stroke="#29485c" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+<g id="solar-23" transform="translate(206.44 430.76) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="44.8" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="17.023999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.464" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="41.216" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="5.1968" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.8224" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<g id="solar-24" transform="translate(313.96 430.76) rotate(0)">
+<g transform="scale(1 1)">
+<circle cx="0" cy="0" r="44.8" fill="url(#sun)" stroke="#132e50" stroke-width="2"/>
+<circle cx="0" cy="0" r="17.023999999999997" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="30.464" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<circle cx="0" cy="0" r="41.216" fill="none" stroke="#6081a0" stroke-width="0.85"/>
+<path d="M0 0L44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L0.00 44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-44.80 0.00" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L-0.00 -44.80" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L17.14 -41.39" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L31.68 -31.68" fill="none" stroke="#adc8d9" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M0 0L41.39 -17.14" fill="none" stroke="#90adbe" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" />
+<circle cx="0" cy="0" r="5.1968" fill="#e6efeb" stroke="#243d53" stroke-width="1.3"/>
+<circle cx="0" cy="0" r="2.8224" fill="#29485c" stroke="none" stroke-width="1"/>
+</g>
+</g>
+<circle cx="260.2" cy="430.76" r="5.6" fill="#e27936" stroke="#173b44" stroke-width="1.6"/>
+<circle cx="260.2" cy="430.76" r="1.7" fill="#fff5cd" stroke="none" stroke-width="1"/>
+<text x="32" y="390" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16" font-weight="600" fill="#41616a">北 ↑</text>
+<text x="100" y="592" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="16.5" font-weight="600" fill="#173b44">向东移 8 m</text>
+<text x="23" y="648" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="600" fill="#173b44">塔心距 10.4 m</text>
+<text x="382" y="648" text-anchor="end" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17.5" font-weight="500" fill="#41616a">四盘外框 17.6 × 18.4 m</text>
+<text x="23" y="690" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="500" fill="#41616a">单盘直径与东侧农场穹顶相同。</text>
+</g>
+<text x="28" y="831" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">上排从正南看单塔，高度从塔基量到盘心，倾角 30° 仅作示意。下排俯视四盘水平展开状态。每行采用同一比例。</text>
+</svg>

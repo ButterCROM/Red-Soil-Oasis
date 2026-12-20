@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="632" viewBox="0 0 1280 632">
+<title>赤壤绿洲｜西翼生活舱的上下楼路线比较</title>
+<desc>比较双层西廊加西翼内梯、双层西廊共用主楼旋梯、仅二层西廊加西翼内梯。蓝线为从西翼一层到卧室的路线。</desc>
+<rect x="0" y="0" width="1280" height="632" rx="0" fill="#f5f3ec" stroke="none" stroke-width="0"/>
+<text x="30" y="50" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="32" font-weight="700" fill="#173b44">西翼生活舱</text>
+<text x="212" y="49" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="24" font-weight="600" fill="#41616a">/   两层之间的三种走法</text>
+<path d="M716 41L755 41" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M763 41L750 48L750 34Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="775" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="600" fill="#0e709f">从西翼一层去样板卧室</text>
+<path d="M1046 41L1090 41" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="1103" y="48" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="19" font-weight="500" fill="#41616a">其他可走路线</text>
+<g id="scheme-1" transform="translate(22 80) rotate(0)">
+<rect x="0" y="0" width="404" height="477" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#173b44">A   双层西廊，舱内设旋梯</text>
+<path d="M23 63H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="90" width="141" height="78" rx="6" fill="#ddefe6" stroke="#63957f" stroke-width="1.9"/>
+<text x="91.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#215f51">西翼二层</text>
+<text x="91.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#215f51">卧室与卫浴</text>
+<rect x="21" y="273" width="141" height="78" rx="6" fill="#fff5e9" stroke="#c99068" stroke-width="1.9"/>
+<text x="91.5" y="305" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#924422">西翼一层</text>
+<text x="91.5" y="333" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#924422">功能待定</text>
+<rect x="242" y="90" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼二层</text>
+<text x="312.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">通往东侧农场</text>
+<rect x="242" y="273" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="304" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼一层</text>
+<text x="312.5" y="332" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">接南北步道</text>
+<path d="M241 129L164 129" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="202" y="113" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="500" fill="#41616a">西廊</text>
+<path d="M163 312L240 312" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="202" y="296" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="500" fill="#41616a">西廊</text>
+<path d="M52 272L52 178" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 170L59 183L45 183Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="112" y="228" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#0e709f">舱内旋梯</text>
+<path d="M275 272L275 170" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="333" y="228" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="500" fill="#41616a">主楼旋梯</text>
+<path d="M23 375H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="411" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">两层都能直达主楼。</text>
+<text x="22" y="447" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">舱内能上下楼，需为旋梯腾出位置。</text>
+</g>
+<g id="scheme-2" transform="translate(438 80) rotate(0)">
+<rect x="0" y="0" width="404" height="477" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="22" font-weight="700" fill="#173b44">B   双层西廊，共用主楼旋梯</text>
+<path d="M23 63H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="90" width="141" height="78" rx="6" fill="#ddefe6" stroke="#63957f" stroke-width="1.9"/>
+<text x="91.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#215f51">西翼二层</text>
+<text x="91.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#215f51">卧室与卫浴</text>
+<rect x="21" y="273" width="141" height="78" rx="6" fill="#fff5e9" stroke="#c99068" stroke-width="1.9"/>
+<text x="91.5" y="305" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#924422">西翼一层</text>
+<text x="91.5" y="333" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#924422">功能待定</text>
+<rect x="242" y="90" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼二层</text>
+<text x="312.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">通往东侧农场</text>
+<rect x="242" y="273" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="304" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼一层</text>
+<text x="312.5" y="332" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">接南北步道</text>
+<path d="M241 129L172 129" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M164 129L177 122L177 136Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="202" y="113" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="500" fill="#0e709f">西廊</text>
+<path d="M163 312L232 312" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M240 312L227 319L227 305Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="202" y="296" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="500" fill="#0e709f">西廊</text>
+<text x="91" y="227" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">舱内不设梯</text>
+<path d="M275 272L275 178" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M275 170L282 183L268 183Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="333" y="228" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#0e709f">主楼旋梯</text>
+<path d="M23 375H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="411" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">西翼留出更多居住空间。</text>
+<text x="22" y="447" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">上下楼要经过主楼，走两段西廊。</text>
+</g>
+<g id="scheme-3" transform="translate(854 80) rotate(0)">
+<rect x="0" y="0" width="404" height="477" rx="0" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="23" y="42" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="23" font-weight="700" fill="#173b44">C   仅二层西廊，舱内设旋梯</text>
+<path d="M23 63H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="21" y="90" width="141" height="78" rx="6" fill="#ddefe6" stroke="#63957f" stroke-width="1.9"/>
+<text x="91.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#215f51">西翼二层</text>
+<text x="91.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#215f51">卧室与卫浴</text>
+<rect x="21" y="273" width="141" height="78" rx="6" fill="#fff5e9" stroke="#c99068" stroke-width="1.9"/>
+<text x="91.5" y="305" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#924422">西翼一层</text>
+<text x="91.5" y="333" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#924422">功能待定</text>
+<rect x="242" y="90" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="121" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼二层</text>
+<text x="312.5" y="149" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">通往东侧农场</text>
+<rect x="242" y="273" width="141" height="78" rx="6" fill="#eff5f8" stroke="#8ca5ad" stroke-width="1.9"/>
+<text x="312.5" y="304" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">主楼一层</text>
+<text x="312.5" y="332" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="400" fill="#41616a">接南北步道</text>
+<path d="M241 129L164 129" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="202" y="113" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="17" font-weight="500" fill="#41616a">西廊</text>
+<path d="M52 272L52 178" fill="none" stroke="#0e709f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M52 170L59 183L45 183Z" fill="#0e709f" stroke="#0e709f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="112" y="228" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="600" fill="#0e709f">舱内旋梯</text>
+<path d="M275 272L275 170" fill="none" stroke="#92a8ad" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="333" y="228" text-anchor="middle" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="500" fill="#41616a">主楼旋梯</text>
+<path d="M23 375H381" fill="none" stroke="#dde7e8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<text x="22" y="411" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="20" font-weight="700" fill="#173b44">住户可在生活舱内上下楼。</text>
+<text x="22" y="447" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">从主楼一层来，要先上楼再下楼。</text>
+</g>
+<text x="26" y="593" text-anchor="start" font-family="Microsoft YaHei UI, Noto Sans SC, sans-serif" font-size="18" font-weight="400" fill="#41616a">二层西廊已定。图中仅表示通行关系，西翼旋梯与首层西廊仍待选择。</text>
+</svg>
