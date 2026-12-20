@@ -36,3 +36,7 @@ Rhino 9 火星居住基地模型 · v261220.02
 - 每人用自己的工作副本，修改前先同步。3DM 是二进制文件，同一时间建议只由一人负责更新。改脚本后同步提交与之匹配的模型和放样表。
 - `run_stage3.py`、`run_stage4_test.py`、`run_final_test.py` 会修改场景或 CSV。只在测试副本运行。日常参观只需打开控制台。
 - 此版本用于课程设计与答辩展示。模型内含原始 Rhino 文件元数据，限组内分享。
+
+## 贡献者
+
+- [@ButterCROM](https://github.com/ButterCROM)
