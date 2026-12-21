@@ -1,0 +1,30 @@
+<svg width="920" height="478" viewBox="0 0 920 478" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, SimHei, sans-serif" fill="#172f43">
+<rect width="920" height="478" rx="16" fill="#f4f5f3"/>
+<text x="28" y="38" font-size="23" font-weight="bold">南北连廊  /  通行截面对比</text>
+<text x="890" y="37" font-size="16" text-anchor="end" fill="#475d6d">同一比例 · 人高 1.75 m · 方案试排</text>
+<g transform="translate(239 240)">
+<rect x="-211" y="-180" width="422" height="396" rx="14" fill="white"/>
+<text x="0" y="-149" text-anchor="middle" font-size="20" font-weight="bold" fill="#36577a">A   保留圆形波纹廊</text>
+<circle r="132" fill="#ecf0f3" stroke="#a5b6c3" stroke-width="1.6"/><circle r="122" fill="#c3d1db" stroke="#95aabb" stroke-width="1"/><circle r="110" fill="#f9fbfc" stroke="#36577a" stroke-width="2.6"/>
+<path d="M-144 0H144 M0 -118V115" fill="none" stroke="#a5b6c3" stroke-dasharray="4 5"/>
+<g fill="#263e50" stroke="#263e50" stroke-width="4" stroke-linejoin="round">
+<circle cy="-68" r="10"/><path d="M-8 -54L-17 -50L-23 -12L-21 0L-18 0L-13 -32L-10 -9L-11 10L-15 53L-14 90L-19 93H-8L-6 54L0 20L6 54L8 93H19L14 89L15 54L11 10L10 -8L13 -32L18 0L21 0L23 -12L17 -50L8 -54Z"/></g>
+<line x1="-153" y1="95" x2="153" y2="95" stroke="#bf5a28" stroke-dasharray="4 4"/>
+<path d="M-50 95 H50 L39 101 H-39Z" fill="#d5682f"/>
+<path d="M-50 105V145M50 105V145M-50 140H50" stroke="#b84c23" fill="none" stroke-width="1.5"/>
+<text x="0" y="168" text-anchor="middle" font-size="21" font-weight="bold" fill="#a44421">步道 1.00 m</text>
+<text x="0" y="196" text-anchor="middle" font-size="16" fill="#475d6d">沿用原法兰，适合单人通行</text>
+</g><g transform="translate(681 240)">
+<rect x="-211" y="-180" width="422" height="396" rx="14" fill="white"/>
+<text x="0" y="-149" text-anchor="middle" font-size="20" font-weight="bold" fill="#08766c">B   圆角矩形波纹廊</text>
+<rect x="-132" y="-132" width="264" height="264" rx="67" fill="#ecf0f3" stroke="#a5b6c3" stroke-width="1.6"/><rect x="-122" y="-122" width="244" height="244" rx="57" fill="#c3d1db" stroke="#95aabb" stroke-width="1"/><rect x="-110" y="-110" width="220" height="220" rx="45" fill="#f9fbfc" stroke="#08766c" stroke-width="2.6"/>
+<path d="M-144 0H144 M0 -118V115" fill="none" stroke="#a5b6c3" stroke-dasharray="4 5"/>
+<g fill="#263e50" stroke="#263e50" stroke-width="4" stroke-linejoin="round">
+<circle cy="-68" r="10"/><path d="M-8 -54L-17 -50L-23 -12L-21 0L-18 0L-13 -32L-10 -9L-11 10L-15 53L-14 90L-19 93H-8L-6 54L0 20L6 54L8 93H19L14 89L15 54L11 10L10 -8L13 -32L18 0L21 0L23 -12L17 -50L8 -54Z"/></g>
+<line x1="-153" y1="95" x2="153" y2="95" stroke="#bf5a28" stroke-dasharray="4 4"/>
+<rect x="-80" y="95" width="160" height="4" fill="#d5682f"/>
+<path d="M-80 105V145M80 105V145M-80 140H80" stroke="#b84c23" fill="none" stroke-width="1.5"/>
+<text x="0" y="168" text-anchor="middle" font-size="21" font-weight="bold" fill="#a44421">步道 1.60 m</text>
+<text x="0" y="196" text-anchor="middle" font-size="16" fill="#475d6d">方便携筐通行，重做南北法兰</text>
+</g>
+</svg>

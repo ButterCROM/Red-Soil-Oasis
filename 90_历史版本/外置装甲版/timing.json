@@ -1,0 +1,93 @@
+[
+  {
+    "action": "set_weather",
+    "key": "solar_storm",
+    "mode": "closed",
+    "seconds": 0.004022699999950419,
+    "including_redraw": 0.004322200000387966
+  },
+  {
+    "action": "set_weather",
+    "key": "night",
+    "mode": "half",
+    "seconds": 0.0017602999996597646,
+    "including_redraw": 0.0019372000006114831
+  },
+  {
+    "action": "set_weather",
+    "key": "dust_storm",
+    "mode": "closed",
+    "seconds": 0.001441500000510132,
+    "including_redraw": 0.0015626999993401114
+  },
+  {
+    "action": "set_weather",
+    "key": "day",
+    "mode": "open",
+    "seconds": 0.002221599999757018,
+    "including_redraw": 0.0024056000002019573
+  },
+  {
+    "action": "set_armor_state",
+    "key": "half",
+    "mode": "half",
+    "seconds": 0.0007521000006818213,
+    "including_redraw": 0.0009546999999656691
+  },
+  {
+    "action": "set_armor_state",
+    "key": "closed",
+    "mode": "closed",
+    "seconds": 0.0004895000001852168,
+    "including_redraw": 0.000603899999987334
+  },
+  {
+    "action": "set_armor_state",
+    "key": "open",
+    "mode": "open",
+    "seconds": 0.0005016999994040816,
+    "including_redraw": 0.0006182000006447197
+  },
+  {
+    "action": "set_armor_state",
+    "key": "half",
+    "mode": "half",
+    "seconds": 0.0004555000004984322,
+    "including_redraw": 0.0005750000000261934
+  },
+  {
+    "action": "set_armor_state",
+    "key": "closed",
+    "mode": "closed",
+    "seconds": 0.0010455000001456938,
+    "including_redraw": 0.0012817000006180024
+  },
+  {
+    "action": "set_armor_state",
+    "key": "open",
+    "mode": "open",
+    "seconds": 0.0005123999999341322,
+    "including_redraw": 0.0006332000002657878
+  },
+  {
+    "action": "set_armor_state",
+    "key": "half",
+    "mode": "half",
+    "seconds": 0.0004608999997799401,
+    "including_redraw": 0.000567600000067614
+  },
+  {
+    "action": "set_armor_state",
+    "key": "closed",
+    "mode": "closed",
+    "seconds": 0.0015030999993541627,
+    "including_redraw": 0.0018823000000338652
+  },
+  {
+    "action": "set_armor_state",
+    "key": "open",
+    "mode": "open",
+    "seconds": 0.001655899999605026,
+    "including_redraw": 0.0020456000002013752
+  }
+]

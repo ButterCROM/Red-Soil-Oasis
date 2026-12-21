@@ -1,0 +1,117 @@
+{
+  "original": 555,
+  "geometry_changes": [],
+  "survey": 120,
+  "coated": [
+    [
+      "Outpost2/FARM-02/skylight",
+      "ARES08 / Low-E skylight",
+      0.89,
+      0.89
+    ],
+    [
+      "Outpost2/FARM-01/skylight",
+      "ARES08 / Low-E skylight",
+      0.89,
+      0.89
+    ],
+    [
+      "Outpost2/ETFE/film",
+      "ARES08 / Low-E film",
+      0.74,
+      0.74
+    ],
+    [
+      "Outpost2/panorama/skylight",
+      "ARES08 / Low-E skylight",
+      0.89,
+      0.89
+    ],
+    [
+      "Outpost2/roof/skylight",
+      "ARES08 / Low-E skylight",
+      0.89,
+      0.89
+    ],
+    [
+      "Outpost2/star-glass/skylight",
+      "ARES08 / Low-E skylight",
+      0.89,
+      0.89
+    ],
+    [
+      "Outpost2/hull-window/mist",
+      "ARES08 / Low-E mist",
+      0.62,
+      0.62
+    ]
+  ],
+  "stored": {
+    "08_外置防护装甲::装甲_穹顶花瓣": 40,
+    "08_外置防护装甲::装甲_穹顶花瓣::open": 10,
+    "08_外置防护装甲::装甲_穹顶花瓣::half": 13,
+    "08_外置防护装甲::装甲_穹顶花瓣::closed": 23,
+    "08_外置防护装甲::装甲_农业滑轨壳": 19,
+    "08_外置防护装甲::装甲_农业滑轨壳::open": 7,
+    "08_外置防护装甲::装甲_农业滑轨壳::half": 7,
+    "08_外置防护装甲::装甲_农业滑轨壳::closed": 7,
+    "08_外置防护装甲::装甲_连廊护甲": 5,
+    "08_外置防护装甲::装甲_连廊护甲::open": 9,
+    "08_外置防护装甲::装甲_连廊护甲::half": 9,
+    "08_外置防护装甲::装甲_连廊护甲::closed": 9,
+    "08_外置防护装甲::装甲_窗洞百叶与驱动件": 5,
+    "08_外置防护装甲::装甲_窗洞百叶与驱动件::open": 11,
+    "08_外置防护装甲::装甲_窗洞百叶与驱动件::half": 11,
+    "08_外置防护装甲::装甲_窗洞百叶与驱动件::closed": 12
+  },
+  "states": {
+    "open": {
+      "visible": 106,
+      "category_counts": [
+        50,
+        26,
+        14,
+        16
+      ],
+      "intersection": "False",
+      "cross": [
+        "False",
+        "False",
+        "False"
+      ]
+    },
+    "half": {
+      "visible": 109,
+      "category_counts": [
+        53,
+        26,
+        14,
+        16
+      ],
+      "intersection": "False",
+      "cross": [
+        "False",
+        "False",
+        "False"
+      ]
+    },
+    "closed": {
+      "visible": 120,
+      "category_counts": [
+        63,
+        26,
+        14,
+        17
+      ],
+      "intersection": "False",
+      "cross": [
+        "False",
+        "False",
+        "False"
+      ]
+    }
+  },
+  "objects": 197,
+  "bad": [],
+  "open_mesh": []
+}

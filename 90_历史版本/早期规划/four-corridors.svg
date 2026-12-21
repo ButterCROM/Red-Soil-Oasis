@@ -1,0 +1,34 @@
+<svg width="920" height="478" viewBox="0 0 920 478" xmlns="http://www.w3.org/2000/svg" font-family="Microsoft YaHei, SimHei, sans-serif" fill="#172f43">
+<rect width="920" height="478" rx="16" fill="#f4f5f3"/>
+<text x="28" y="38" font-size="23" font-weight="bold">四向连廊  /  统一圆角矩形</text>
+<text x="890" y="37" font-size="16" text-anchor="end" fill="#475d6d">连接示意 · 截面尺寸待校核</text>
+<g transform="translate(239 240)">
+<rect x="-211" y="-180" width="422" height="396" rx="14" fill="white"/>
+<text x="0" y="-148" text-anchor="middle" font-size="20" font-weight="bold" fill="#254760">四向连接 · 北侧在上</text>
+<g transform="translate(0 9)" stroke-linejoin="round" stroke-width="2">
+<g transform="rotate(0)"><rect x="-15" y="-96" width="30" height="49" rx="4" fill="#d4f1eb" stroke="#097567"/><path d="M-14 -87h28" stroke="#74ac9f"/><path d="M-14 -80h28" stroke="#74ac9f"/><path d="M-14 -73h28" stroke="#74ac9f"/><path d="M-14 -66h28" stroke="#74ac9f"/><path d="M-14 -59h28" stroke="#74ac9f"/></g><g transform="rotate(90)"><rect x="-15" y="-96" width="30" height="49" rx="4" fill="#e2eaf2" stroke="#69829c"/><path d="M-14 -87h28" stroke="#9baec2"/><path d="M-14 -80h28" stroke="#9baec2"/><path d="M-14 -73h28" stroke="#9baec2"/><path d="M-14 -66h28" stroke="#9baec2"/><path d="M-14 -59h28" stroke="#9baec2"/></g><g transform="rotate(180)"><rect x="-15" y="-96" width="30" height="49" rx="4" fill="#d4f1eb" stroke="#097567"/><path d="M-14 -87h28" stroke="#74ac9f"/><path d="M-14 -80h28" stroke="#74ac9f"/><path d="M-14 -73h28" stroke="#74ac9f"/><path d="M-14 -66h28" stroke="#74ac9f"/><path d="M-14 -59h28" stroke="#74ac9f"/></g><g transform="rotate(270)"><rect x="-15" y="-96" width="30" height="49" rx="4" fill="#e2eaf2" stroke="#69829c"/><path d="M-14 -87h28" stroke="#9baec2"/><path d="M-14 -80h28" stroke="#9baec2"/><path d="M-14 -73h28" stroke="#9baec2"/><path d="M-14 -66h28" stroke="#9baec2"/><path d="M-14 -59h28" stroke="#9baec2"/></g>
+<path d="M-22 -52H22L52 -22V22L22 52H-22L-52 22V-22Z" fill="#ecf5f5" stroke="#12766c"/>
+<g stroke="#08766c" fill="#eef8f4">
+<path d="M-25 -133H25L48 -106L25 -79H-25L-48 -106Z"/>
+<path d="M-25 79H25L48 106L25 133H-25L-48 106Z"/></g>
+<path d="M-170 0L-147 -32H-103L-80 0L-103 32H-147Z" fill="#edf3f7" stroke="#657e96"/>
+<circle cx="133" r="46" fill="#edf3f7" stroke="#657e96"/>
+<path d="M0 -57V-73M0 73V57" stroke="#08766c" stroke-width="3"/><path d="M-6 -68L0 -76L6 -68M-6 62L0 54L6 62" fill="none" stroke="#08766c" stroke-width="3"/>
+<g stroke="none" text-anchor="middle" font-size="17" font-weight="bold"><text y="-100">花园</text><text y="6">核心舱</text><text x="-125" y="6">西翼</text><text x="133" y="6">温室</text><text y="112">南气闸</text></g></g>
+<text font-size="16" x="0" y="172" text-anchor="middle" fill="#08766c" font-weight="bold">南北两廊贯通，花园可拆装</text>
+<text x="0" y="196" text-anchor="middle" font-size="16" fill="#475d6d">东西两廊同步换型，保留原通行状态</text>
+</g>
+<g transform="translate(681 240)">
+<rect x="-211" y="-180" width="422" height="396" rx="14" fill="white"/>
+<text x="0" y="-149" text-anchor="middle" font-size="20" font-weight="bold" fill="#08766c">共用截面 · 人高 1.75 m</text>
+<rect x="-132" y="-132" width="264" height="264" rx="67" fill="#ecf0f3" stroke="#a5b6c3" stroke-width="1.6"/><rect x="-122" y="-122" width="244" height="244" rx="57" fill="#c3d1db" stroke="#95aabb" stroke-width="1"/><rect x="-110" y="-110" width="220" height="220" rx="45" fill="#f9fbfc" stroke="#08766c" stroke-width="2.6"/>
+<path d="M-144 0H144 M0 -118V115" fill="none" stroke="#a5b6c3" stroke-dasharray="4 5"/>
+<g fill="#263e50" stroke="#263e50" stroke-width="4" stroke-linejoin="round">
+<circle cy="-68" r="10"/><path d="M-8 -54L-17 -50L-23 -12L-21 0L-18 0L-13 -32L-10 -9L-11 10L-15 53L-14 90L-19 93H-8L-6 54L0 20L6 54L8 93H19L14 89L15 54L11 10L10 -8L13 -32L18 0L21 0L23 -12L17 -50L8 -54Z"/></g>
+<line x1="-153" y1="95" x2="153" y2="95" stroke="#bf5a28" stroke-dasharray="4 4"/>
+<rect x="-80" y="95" width="160" height="4" fill="#d5682f"/>
+<path d="M-80 105V145M80 105V145M-80 140H80" stroke="#b84c23" fill="none" stroke-width="1.5"/>
+<text x="0" y="168" text-anchor="middle" font-size="21" font-weight="bold" fill="#a44421">步道 1.60 m</text>
+<text x="0" y="196" text-anchor="middle" font-size="16" fill="#475d6d">轴线净高约 2.05 m，步道面试取 +3.35 m</text>
+</g>
+</svg>

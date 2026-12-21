@@ -1,0 +1,10 @@
+_-ScriptEditor _R (
+#! python 3
+import runpy, Rhino
+from pathlib import Path
+d=Rhino.RhinoDoc.ActiveDoc
+assert d and d.Layers.FindName("08_外置防护装甲"), "请先打开装甲版"
+base=Path(d.Path).parent
+if not (base/"装甲控制台.py").exists():base=base/"外置装甲"
+runpy.run_path(str(base/"装甲控制台.py"),init_globals={"__rhino_doc__":d})
+)
