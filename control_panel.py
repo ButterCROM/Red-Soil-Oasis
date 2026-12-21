@@ -60,6 +60,11 @@ def show():
             labels["amp"].Text="地形振幅    {:.2f} m     花园{}   ·   {}".format(
                 s["amp"],"已安装" if s["garden"] else "已拆下",s["door"])
             labels["flow"].Text="设施管线    "+names[s["highlight"]]+"      光伏塔    "+s["solar"]
+            if "armor" in labels:
+                state=doc.Strings.GetValue("Armor.State")
+                weather=doc.Strings.GetValue("Orbit.Weather")
+                sky={"day":"白昼","night":"夜间","dust_storm":"沙尘暴","solar_storm":"太阳风暴"}
+                labels["armor"].Text="外置装甲    "+ops["armor_modes"].get(state,"待切换")+"     /     "+sky.get(weather,"")
             last=s["last"]
             if last:
                 labels["log"].Text=("完成" if last["ok"] else "未执行")+"   %.4f s\n"%last["seconds"]+last["summary"]
@@ -99,6 +104,26 @@ def show():
     labels["amp"]=label("",10,True)
     row(*(call(str(a)+" m","set_terrain_slope",a) for a in (1.2,1.6,2.0)))
     row(toggle("拆装花园","set_garden_installed","garden"),toggle("昼夜切换","toggle_night_warm_lights","night"))
+    def named_view(caption,name):
+        def restore_view():
+            try:
+                ops["sync"]()
+                i=doc.NamedViews.FindByName(name)
+                if i<0 or not doc.NamedViews.Restore(i,doc.Views.ActiveView.ActiveViewport):
+                    raise ValueError("无法恢复视图 "+name)
+                doc.Views.Redraw()
+            except Exception as exc:
+                labels["log"].Text=str(exc)
+        return caption,restore_view
+    if doc.Layers.FindName("08_核心舱内饰"):
+        row(named_view("起居厅","View_Interior_Lounge"),call("白昼","set_weather","day"),
+            call("夜间","set_weather","night"),call("沙尘暴","set_weather","dust_storm"))
+    if doc.Layers.FindByFullPath(ops["armor_root"],-1)>=0:
+        labels["armor"]=label("外置装甲",10,True)
+        row(call("采光","set_armor_state","open"),call("半掩","set_armor_state","half"),
+            call("全封","set_armor_state","closed"),call("太阳风暴","set_weather","solar_storm"))
+        row(named_view("V19 穹顶","V19_仰望穹顶"),named_view("V5 双棚","V5_东北农业"),
+            named_view("V17 连廊","V17_双层连廊"),named_view("V15 客厅","V15_星空客厅"))
     labels["flow"]=label("",10,True)
     row(*(call(names[k],"toggle_utility_highlight",k) for k in ("power","water","nutrient",None)))
     row(call("开盘","set_solar","展开"),call("收盘 / 伸臂","set_solar","收盘"),

@@ -1,0 +1,100 @@
+{
+  "01": {
+    "name": "01_Hero_Mars_Aerial.png",
+    "bytes": 4023142,
+    "passes": 80,
+    "time": 26.63,
+    "sha256": "b33c8d1b49f5dd9f4d3912433cdf56fd201e73d6c5b1139f24df28ee36264b4f"
+  },
+  "02": {
+    "name": "02_Site_Plan_Zoning.png",
+    "bytes": 3829093,
+    "passes": 80,
+    "time": 23.56,
+    "sha256": "ef66fc294a1c9c2945c2502c9f99aa78c3093d555b1ccf8381b6db93fcc8b2f1"
+  },
+  "03": {
+    "name": "03_Structure_Pods_Legs.png",
+    "bytes": 3329808,
+    "passes": 80,
+    "time": 18.08,
+    "sha256": "0ecd7a3882006e8f4d31036712987bedb1684a3cea6842342de9db8b75abff58"
+  },
+  "04": {
+    "name": "04_South_Airlock_Entry.png",
+    "bytes": 3080326,
+    "passes": 80,
+    "time": 15.68,
+    "sha256": "6fac6b5e579356770097656d7b6c97b5cd5b8867ee1c9c4bdf22750c82a6f355"
+  },
+  "05": {
+    "name": "05_Eco_Agri_Microgrid.png",
+    "bytes": 4585358,
+    "passes": 80,
+    "time": 19.78,
+    "sha256": "edd5ccfe329fd09b4c3432da4b039268a4e664b093505655330a42d079714d14"
+  },
+  "05b": {
+    "name": "05b_Energy_Solar_Storage.png",
+    "bytes": 4220049,
+    "passes": 80,
+    "time": 15.29,
+    "sha256": "2d7d71169da4f4b67d3046b115849e0748ba6b0f3e113b6289a1660634911f3b"
+  },
+  "05c": {
+    "name": "05c_Microalgae_Walkway.png",
+    "bytes": 3082888,
+    "passes": 80,
+    "time": 32.05,
+    "sha256": "3db05f75337d912c9c331fa1a35e187255f0f6cd6ce2481712fa81ee97c33e29"
+  },
+  "06a": {
+    "name": "06a_Armor_Open_Half.png",
+    "bytes": 3931978,
+    "passes": 80,
+    "time": 44.61,
+    "sha256": "fe351bb313e8d9446ae1aa277b1582518912bf3a20b93047c23f11e34539956f"
+  },
+  "06b": {
+    "name": "06b_Armor_Closed.png",
+    "bytes": 3076210,
+    "passes": 80,
+    "time": 17.22,
+    "sha256": "43934b92cb0c9b9eff7122e2532660534f99498410bf2e15ed97ab02e57c329c"
+  },
+  "07": {
+    "name": "07_Earth_Memory_Garden.png",
+    "bytes": 2664146,
+    "passes": 96,
+    "time": 119.99,
+    "sha256": "12b4671a0e41a86f23e6fb45b6740397bce0ba635be3367d0faf7d464c01b5f3"
+  },
+  "08": {
+    "name": "08_Interior_Starry_Lounge.png",
+    "bytes": 4212443,
+    "passes": 96,
+    "time": 115.05,
+    "sha256": "a1353e84ad2cf59ded2e893cc1e5b6bb754389b64a67d06ccf4c33eaf0f3ba70"
+  },
+  "09a": {
+    "name": "09a_Mars_Night_View.png",
+    "bytes": 2239801,
+    "passes": 96,
+    "time": 38.26,
+    "sha256": "f3fcedbce18c53f6c34c343204bfce3df856e9c1973371feb0a27e902fe4acb5"
+  },
+  "09b": {
+    "name": "09b_Dust_Storm_Mode.png",
+    "bytes": 2624128,
+    "passes": 80,
+    "time": 28.59,
+    "sha256": "f7c1c27db29b92d7febf899f84371ee2cf5417b0de996ad091325db8b84a0df5"
+  },
+  "10": {
+    "name": "10_Construction_Coords_Axon.png",
+    "bytes": 3799526,
+    "passes": 80,
+    "time": 14.14,
+    "sha256": "dd123df0d1311c35e607fa5db581eb870a35b4ac06ee1939215746bef07884e4"
+  }
+}

@@ -29,6 +29,10 @@ fields = ("GARDEN_INSTALLED","HIGHLIGHT","AIRLOCK","ACTIVE_SCENE","NIGHT_WARM_MO
 session = ("oasis.v1",doc.RuntimeSerialNumber)
 key_state="Oasis.State.v1"
 key_flow="Oasis.Flow.v1"
+armor_root="08_外置防护装甲"
+armor_groups=("装甲_穹顶花瓣","装甲_农业滑轨壳","装甲_连廊护甲","装甲_窗洞百叶与驱动件")
+armor_modes={"open":"采光","half":"半掩","closed":"全封"}
+weather_armor={"day":"open","night":"half","dust_storm":"closed","solar_storm":"closed"}
 
 
 
@@ -131,7 +135,7 @@ def operation(fn):
             doc.Views.RedrawEnabled=False
             summary=fn(*args,**kwargs)
             value=json.dumps(snapshot(),ensure_ascii=False)
-            if doc.Strings.GetValue(key_state)!=value:
+            if fn.__name__!="set_armor_state" and doc.Strings.GetValue(key_state)!=value:
                 doc.Strings.SetString(key_state,value)
             sc.sticky[("oasis.owner",str(root))]=session[1]
             ok=True
@@ -162,13 +166,105 @@ sync()
 
 
 
-def lighting():
+@contextmanager
+def _switch_armor(mode,optional=False):
+    """固定件留在类别层。先核对整套图层，切换失败时恢复已改的可见性。"""
+    if mode not in armor_modes:
+        raise ValueError("装甲支持 open / half / closed")
+    table=doc.Layers
+    if optional and table.FindByFullPath(armor_root,-1)<0:
+        yield False
+        return
+    def layer(path):
+        i=table.FindByFullPath(path,-1)
+        if i<0:
+            raise ValueError("缺少图层 "+path)
+        return table[i]
+    if not layer(armor_root).IsVisible:
+        raise ValueError("请先显示 "+armor_root)
+    changes=[]
+    for group in armor_groups:
+        path=armor_root+"::"+group
+        if not layer(path).IsVisible:
+            raise ValueError("请先显示 "+group)
+        for posture in armor_modes:
+            leaf=layer(path+"::"+posture)
+            visible=posture==mode
+            if leaf.IsVisible!=visible:
+                if table.CurrentLayerIndex==leaf.Index or leaf.IsReference:
+                    raise ValueError("无法切换当前或引用图层 "+leaf.FullPath)
+                changes.append((leaf.Index,visible))
+    def show(i,visible):
+        leaf=table[i]
+        leaf.IsVisible=visible
+        if not table.Modify(leaf,i,True) or table[i].IsVisible!=visible:
+            raise RuntimeError("图层切换失败 "+leaf.FullPath)
+    history=[]
+    try:
+        for i,visible in changes:
+            history.append((i,not visible))
+            show(i,visible)
+        yield True
+        if doc.Strings.GetValue("Armor.State")!=mode:
+            doc.Strings.SetString("Armor.State",mode)
+    except Exception:
+        for i,visible in reversed(history):
+            if table[i].IsVisible!=visible:
+                show(i,visible)
+        raise
+
+
+@operation
+def set_armor_state(mode="open"):
+    """仅切换当前模型的装甲预置姿态，不改天气或重建基地。"""
+    with _switch_armor(mode):
+        return "外置装甲 · "+armor_modes[mode]
+
+
+def lighting(mode=None):
     night = config.NIGHT_WARM_MODE
     settings = doc.RenderSettings
     ambient = config.AMBIENT["night" if night else config.ACTIVE_SCENE]
     settings.AmbientLight = Color.FromArgb(*ambient)
     doc.RenderSettings = settings
     doc.Lights.Skylight.Enabled = not night
+    if doc.Layers.FindName("08_核心舱内饰"):
+        mode=mode or doc.Strings.GetValue("Orbit.Weather")
+        if not night: mode="day"
+        elif mode not in ("dust_storm","solar_storm"): mode="night"
+        _lounge_lights(mode)
+
+
+def _lounge_lights(mode):
+    factors={"day":(.54,.46,.64),"night":(1.,1.,1.),"dust_storm":(1.12,1.32,1.14),
+             "solar_storm":(1.26,1.18,1.06)}
+    values={"星环":(0,1.12,28.),"暖槽":(1,.21,3.2),"水雾":(2,.46,7.5)}
+    for obj in list(doc.Lights):
+        if obj.IsDeleted: continue
+        light=obj.LightGeometry
+        name=(light.Name or "").split("/")
+        if len(name)!=3 or name[0]!="ORBIT" or name[1] not in values: continue
+        i,power,watts=values[name[1]]
+        k=factors[mode][i]
+        light.Intensity=power*k
+        light.PowerWatts=watts*k
+        if not doc.Lights.Modify(obj.Index,light):
+            raise RuntimeError(light.Name)
+    doc.Strings.SetString("Orbit.Weather",mode)
+
+
+@operation
+def set_weather(mode="day"):
+    """场景曝光与起居厅灯光预设，不改动舱壳及舷窗材质。"""
+    if mode not in weather_armor:
+        raise ValueError("支持 day / night / dust_storm / solar_storm")
+    if not doc.Layers.FindName("08_核心舱内饰"):
+        raise ValueError("请先打开深空起居厅模型")
+    posture=weather_armor[mode]
+    with _switch_armor(posture,optional=True) as linked:
+        config.NIGHT_WARM_MODE=mode!="day"
+        lighting(mode)
+    return "起居厅照明 · "+mode+("   装甲"+armor_modes[posture] if linked else "")
 
 
 def paint(targets):
@@ -537,16 +633,19 @@ def move_equipment(eq_id="EQ-WIND-01",new_x=-14.0,new_y=30.0):
 
 @operation
 def toggle_night_warm_lights(enable=True):
-    config.NIGHT_WARM_MODE = bool(enable)
-    windows()
-    lighting()
+    mode="night" if enable else "day"
+    with _switch_armor(weather_armor[mode],optional=True):
+        config.NIGHT_WARM_MODE = bool(enable)
+        windows()
+        lighting(mode)
     return "暖色舷窗及水培灯带，夜间环境光" if enable else "恢复白昼照明"
 
 
 @operation
 def reset_default():
     restore(defaults)
-    rebuild("terrain","core","greenhouse","legs","corridors","equipment")
-    lighting()
+    with _switch_armor("open",optional=True):
+        rebuild("terrain","core","greenhouse","legs","corridors","equipment")
+        lighting("day")
     assembly["camera"](doc)
     return f"默认火星白昼，放样 {len(assembly['rows'])} 点"
